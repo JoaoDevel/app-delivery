@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "app-delivey",
+    "name": "app-delivery",
     "slug": "app-delivey",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -22,8 +22,9 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      // "output": "static",
+      // "favicon": "./assets/images/favicon.png",
+      "bundler": "metro"
     },
     "plugins": [
       "expo-router",
